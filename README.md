@@ -1,15 +1,14 @@
-# Hi, I'm AHooper97
+# Hi, I'm Andrew
 
-Welcome to my GitHub profile. I use this space to share projects, experiments,
-and learning notes.
+[One-line intro: what you do or build]
 
-## Focus
-- Building small, useful tools
-- Improving developer workflows
-- Exploring new ideas in public
+## What I'm working on
+- [Current project 1]
+- [Current project 2]
 
 ## Projects
-- `hello-world`: A simple GitHub Pages site starter
+- [Project name](https://github.com/Ahooper97/[repo]): [one-line description]
 
-## Reach me
-- GitHub: https://github.com/AHooper97
+## Contact
+- GitHub: [@Ahooper97](https://github.com/Ahooper97)
+- [Email or other link]
